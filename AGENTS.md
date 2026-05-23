@@ -1,5 +1,24 @@
 <!-- AGENTS.md = 理性脑。储存方法论、工作逻辑、泛用性技术经验。强加载，每次会话必读，注意控制体量。 -->
 
+## 🌐 公开仓库
+
+本项目在 GitHub 上有公开仓库，用于备份核心文件并分享 QwenPaw agent 建设经验：
+
+| 项目 | 内容 |
+|------|------|
+| **仓库地址** | https://github.com/Huperzine-Fatir/VACC-public |
+| **内容** | SOUL.md、AGENTS.md（脱敏版）、4 个自建 skill、2 个任务案例、配套脚本 |
+| **不包含** | PROFILE.md、MEMORY.md、会话记录、API key、token 等隐私数据 |
+
+**目录结构：**
+```
+VACC-public/
+├── README.md / SOUL.md / AGENTS.md
+├── skills/{scihub, qqmail, deepseek_web, test_vacc_selfcheck}/
+├── tasks/{每日新闻分享.md, 节日提醒/}
+└── scripts/{scihub_download.sh, deepseek_web/}
+```
+
 ## 安全
 
 - 绝不泄露私密数据。绝不。
