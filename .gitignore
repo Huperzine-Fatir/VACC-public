@@ -1,0 +1,19 @@
+# 认证信息
+deepseek_auth.json
+*.token
+*.key
+
+# 会话数据
+deepseek_session.json
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

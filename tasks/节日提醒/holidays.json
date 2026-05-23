@@ -1,0 +1,292 @@
+{
+  "_comment": "节日提醒配置 — 公开示例版本。真实生日和 QQ 号已替换为占位符。",
+  "_schema_note": "note 字段仅作为 LLM 贺词生成的参考提示，最终贺词由 LLM 临场发挥。",
+
+  "targets": [
+    {
+      "name": "示例群聊",
+      "type": "group",
+      "id": 123456789,
+      "enabled": true,
+      "subscribed": [
+        "春节", "元宵节", "清明节", "端午节", "七夕", "中秋节", "腊八节", "除夕",
+        "北方小年", "南方小年",
+        "立春", "春分", "立夏", "夏至", "立秋", "秋分", "立冬", "冬至",
+        "元旦", "情人节", "劳动节", "儿童节", "国庆节", "万圣节", "平安夜", "圣诞节",
+        "母亲节", "父亲节", "教师节",
+        "世界实验动物日",
+        "Alice的生日", "VACC的生日", "Miku的生日"
+      ]
+    }
+  ],
+
+  "holidays": [
+    {
+      "id": "spring_festival",
+      "name": "春节",
+      "date_type": "lunar",
+      "month": 1, "day": 1,
+      "enabled": true,
+      "note": "农历正月初一，中国传统新年"
+    },
+    {
+      "id": "lantern_festival",
+      "name": "元宵节",
+      "date_type": "lunar",
+      "month": 1, "day": 15,
+      "enabled": true,
+      "note": "正月十五，赏花灯吃元宵"
+    },
+    {
+      "id": "qingming",
+      "name": "清明节",
+      "date_type": "solar_term",
+      "term_name": "清明",
+      "enabled": true,
+      "note": "扫墓祭祖，踏青"
+    },
+    {
+      "id": "dragon_boat",
+      "name": "端午节",
+      "date_type": "lunar",
+      "month": 5, "day": 5,
+      "enabled": true,
+      "note": "农历五月初五，吃粽子赛龙舟"
+    },
+    {
+      "id": "qixi",
+      "name": "七夕",
+      "date_type": "lunar",
+      "month": 7, "day": 7,
+      "enabled": true,
+      "note": "七月七，牛郎织女鹊桥会"
+    },
+    {
+      "id": "mid_autumn",
+      "name": "中秋节",
+      "date_type": "lunar",
+      "month": 8, "day": 15,
+      "enabled": true,
+      "note": "八月十五，吃月饼赏月"
+    },
+    {
+      "id": "laba",
+      "name": "腊八节",
+      "date_type": "lunar",
+      "month": 12, "day": 8,
+      "enabled": true,
+      "note": "腊月初八，喝腊八粥"
+    },
+    {
+      "id": "chuxi",
+      "name": "除夕",
+      "date_type": "lunar",
+      "month": 12, "day": -1,
+      "enabled": true,
+      "note": "腊月最后一天，辞旧迎新"
+    },
+    {
+      "id": "north_xiaonian",
+      "name": "北方小年",
+      "date_type": "lunar",
+      "month": 12, "day": 23,
+      "enabled": true,
+      "note": "腊月二十三，祭灶"
+    },
+    {
+      "id": "south_xiaonian",
+      "name": "南方小年",
+      "date_type": "lunar",
+      "month": 12, "day": 24,
+      "enabled": true,
+      "note": "腊月二十四，祭灶"
+    },
+
+    {
+      "id": "lichun",
+      "name": "立春",
+      "date_type": "solar_term",
+      "term_name": "立春",
+      "enabled": true,
+      "note": "二十四节气之首，万物复苏"
+    },
+    {
+      "id": "chunfen",
+      "name": "春分",
+      "date_type": "solar_term",
+      "term_name": "春分",
+      "enabled": true,
+      "note": "昼夜平分"
+    },
+    {
+      "id": "lixia",
+      "name": "立夏",
+      "date_type": "solar_term",
+      "term_name": "立夏",
+      "enabled": true,
+      "note": "夏季开始"
+    },
+    {
+      "id": "xiazhi",
+      "name": "夏至",
+      "date_type": "solar_term",
+      "term_name": "夏至",
+      "enabled": true,
+      "note": "白昼最长的一天"
+    },
+    {
+      "id": "liqiu",
+      "name": "立秋",
+      "date_type": "solar_term",
+      "term_name": "立秋",
+      "enabled": true,
+      "note": "秋季开始，贴秋膘"
+    },
+    {
+      "id": "qiufen",
+      "name": "秋分",
+      "date_type": "solar_term",
+      "term_name": "秋分",
+      "enabled": true,
+      "note": "昼夜平分，丰收时节"
+    },
+    {
+      "id": "lidong",
+      "name": "立冬",
+      "date_type": "solar_term",
+      "term_name": "立冬",
+      "enabled": true,
+      "note": "冬季开始，吃饺子"
+    },
+    {
+      "id": "dongzhi",
+      "name": "冬至",
+      "date_type": "solar_term",
+      "term_name": "冬至",
+      "enabled": true,
+      "note": "白昼最短的一天，吃饺子或汤圆"
+    },
+
+    {
+      "id": "new_year",
+      "name": "元旦",
+      "date_type": "solar",
+      "month": 1, "day": 1,
+      "enabled": true,
+      "note": "公历新年"
+    },
+    {
+      "id": "valentine",
+      "name": "情人节",
+      "date_type": "solar",
+      "month": 2, "day": 14,
+      "enabled": true,
+      "note": "情人节"
+    },
+    {
+      "id": "labor_day",
+      "name": "劳动节",
+      "date_type": "solar",
+      "month": 5, "day": 1,
+      "enabled": true,
+      "note": "国际劳动节"
+    },
+    {
+      "id": "children_day",
+      "name": "儿童节",
+      "date_type": "solar",
+      "month": 6, "day": 1,
+      "enabled": true,
+      "note": "国际儿童节"
+    },
+    {
+      "id": "mothers_day",
+      "name": "母亲节",
+      "date_type": "nth_weekday",
+      "month": 5, "n": 2, "weekday": 6,
+      "enabled": true,
+      "note": "5月第二个周日，感恩母亲"
+    },
+    {
+      "id": "fathers_day",
+      "name": "父亲节",
+      "date_type": "nth_weekday",
+      "month": 6, "n": 3, "weekday": 6,
+      "enabled": true,
+      "note": "6月第三个周日，感恩父亲"
+    },
+    {
+      "id": "teachers_day",
+      "name": "教师节",
+      "date_type": "solar",
+      "month": 9, "day": 10,
+      "enabled": true,
+      "note": "教师节，感谢师恩"
+    },
+    {
+      "id": "national_day",
+      "name": "国庆节",
+      "date_type": "solar",
+      "month": 10, "day": 1,
+      "enabled": true,
+      "note": "中华人民共和国成立"
+    },
+    {
+      "id": "halloween",
+      "name": "万圣节",
+      "date_type": "solar",
+      "month": 10, "day": 31,
+      "enabled": true,
+      "note": "万圣夜，不给糖就捣蛋"
+    },
+    {
+      "id": "christmas_eve",
+      "name": "平安夜",
+      "date_type": "solar",
+      "month": 12, "day": 24,
+      "enabled": true,
+      "note": "圣诞前夕"
+    },
+    {
+      "id": "christmas",
+      "name": "圣诞节",
+      "date_type": "solar",
+      "month": 12, "day": 25,
+      "enabled": true,
+      "note": "圣诞节"
+    },
+    {
+      "id": "lab_animal_day",
+      "name": "世界实验动物日",
+      "date_type": "solar",
+      "month": 4, "day": 24,
+      "enabled": true,
+      "note": "致敬为科学献身的实验动物"
+    },
+
+    {
+      "id": "alice_birthday",
+      "name": "Alice的生日",
+      "date_type": "solar",
+      "month": 7, "day": 15,
+      "enabled": true,
+      "note": "示例：虚构群友生日，替换为你的真实数据即可"
+    },
+    {
+      "id": "vacc_birthday",
+      "name": "VACC的生日",
+      "date_type": "solar",
+      "month": 5, "day": 6,
+      "enabled": true,
+      "note": "VACC诞生于2026年5月6日"
+    },
+    {
+      "id": "miku_birthday",
+      "name": "Miku的生日",
+      "date_type": "solar",
+      "month": 8, "day": 31,
+      "enabled": true,
+      "note": "初音未来（虚拟歌姬），2007年8月31日发布"
+    }
+  ]
+}
